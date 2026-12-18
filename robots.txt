@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://miteshpurohit980-byte.github.io/nivara-dental-india/sitemap.xml
